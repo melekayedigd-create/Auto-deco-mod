@@ -1,5 +1,5 @@
 {
-  "geode": ">=4.0.0",
+  "geode": "v6.1.0",
   "version": "1.0.0",
   "id": "mortis.nmednauto-deco-21",
   "name": "nMednauto deco 2.1",
