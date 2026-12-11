@@ -1,0 +1,10 @@
+{
+  "geode": ">=4.0.0",
+  "version": "1.0.0",
+  "id": "mortis.nmednauto-deco-21",
+  "name": "nMednauto deco 2.1",
+  "developer": "Mortis SK",
+  "description": "A temporary, self-contained horror intro for Geometry Dash. All effects stop when the intro ends or the mod is disabled.",
+  "repository": "",
+  "tags": ["fun", "gameplay"]
+}
